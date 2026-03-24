@@ -1,0 +1,243 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    background-color: white;
+    height: 67px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/** box1 **/
+
+.nav-search{
+    display: flex;
+}
+
+.search-icon{
+    height: 40px;
+    width: 44px;
+    background-color: rgb(215, 215, 228);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+}
+
+.search-bar input{
+   width: 500px;
+   height: 40px;
+   border: none;
+   border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    background-color: rgb(215, 215, 228);
+}
+
+/** box2 **/
+.nav-login:hover{
+    background-color:blue;
+    color: white;
+    padding: 8px;
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+}
+
+.man-logo p{
+    display: inline;
+}
+
+.nav-cart p{
+    display: inline;
+}
+
+.nav-seller p{
+    display: inline;
+}
+
+/** panel **/
+
+.panel{
+    height: 126px;
+    background-color: rgb(228, 220, 220);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 10px;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+.box p{
+   color: #333333;
+   font-weight: 600;
+}
+
+/** hero-section **/
+
+.hero-img{
+  height: 221px;
+  margin-top: 20px;
+  margin-left: 99px;
+}
+
+
+/** box **/
+
+.container{
+    display: flex;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.container1{
+    /* background-color:yellow; */
+    width: 417px;
+    height: 564px;
+    margin-left: 15px;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.box-msg{
+    margin-top: 90px;
+    height: 80px;
+    width: 417px;
+    /* background-color: burlywood; */
+    display: flex;
+    align-items:center;
+    
+}
+
+.box-msg p{
+    font-size: 20px;
+    color: #212121;
+    font-weight:bold;
+    padding: 20px;
+}
+
+.box1{
+    height: 238px;
+    width: 186px;
+    border: 0.5px solid black;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.box-img1{
+    background-image: url(headset.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 220px;
+    width: 180px;
+}
+
+.box2{
+    height: 238px;
+    width: 186px;
+    border: 0.5px solid black;
+    margin-left: 10px;
+    /* margin-top: 10px; */
+}
+
+.box-img2{
+    background-image: url(true\ wireless\ .jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 220px;
+    width: 180px;
+}
+.box3{
+    height: 238px;
+    width: 186px;
+    border: 0.5px solid black;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.box-img3{
+    background-image: url(smart\ watch.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 220px;
+    width: 180px;
+}
+
+.box4{
+    height: 238px;
+    width: 186px;
+    border: 0.5px solid black;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.box-img4{
+    background-image: url(neckband.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 220px;
+    width: 180px;
+}
+.big-img{
+    background-image: url(big-img.jpg);
+    background-size:cover;
+    height: 600px;
+    width: 2000px;
+    margin-top: 171px;
+}
+
+/** footer **/
+
+
+footer{
+    background-color: #212121;
+    height: 245px;
+    width: 100vw;
+    border-bottom: 0.1px solid white;
+    border-right: 0.1px solid white;
+    margin-top: 15px;
+    padding: 40px 60px 0px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+footer p{
+    color: #878787;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin: 0px 0px 12px;
+    height: 15px;
+}
+
+footer a{
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+    text-decoration: none;
+    text-transform: capitalize;
+    height: 18px;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+.foot-panel{
+    background-color: #212121;
+    height: 70px;
+    width: 100vw;
+}
+
+.list5 p{
+    text-transform: capitalize;
+}
